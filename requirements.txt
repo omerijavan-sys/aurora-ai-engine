@@ -1,0 +1,9 @@
+# Lightweight local tooling only. GPU libraries (torch, unsloth, vllm) live inside Modal images.
+datasets>=3.0.0
+huggingface_hub>=0.26.0
+modal>=0.73.0
+openai>=1.50.0
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+httpx>=0.27.0
+python-dotenv>=1.0.0

@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+# Zero-local-storage guard: model artifacts must never land in the repo
+*.safetensors
+*.bin
+*.gguf
+*.pt
+outputs/
+checkpoints/
